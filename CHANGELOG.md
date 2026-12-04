@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.4.10](https://github.com/erdigokce/turkey-map-react/compare/v2.4.9...v2.4.10) (2026-12-04)
+
 ## [2.4.9](https://github.com/erdigokce/turkey-map-react/compare/v2.4.8...v2.4.9) (2026-12-03)
 
 ## [2.4.8](https://github.com/erdigokce/turkey-map-react/compare/v2.4.7...v2.4.8) (2026-12-01)
