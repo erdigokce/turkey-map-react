@@ -81,8 +81,8 @@
     "brace-expansion": "^5.0.12"
   },
   "devDependencies": {
-    "@babel/cli": "^8.1.5",
-    "@babel/core": "^8.1.5",
+    "@babel/cli": "^8.1.7",
+    "@babel/core": "^8.1.7",
     "@babel/preset-env": "^8.1.5",
     "@babel/preset-react": "^8.1.5",
     "@babel/preset-typescript": "^8.1.5",
