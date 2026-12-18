@@ -92,7 +92,7 @@
     "@types/jest": "^30.0.0",
     "@types/jest-axe": "^3.5.9",
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-css-modules": "^4.6.8",
     "@types/react-dom": "^19.3.0",
     "babel-jest": "^30.5.2",
