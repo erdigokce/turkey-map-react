@@ -106,7 +106,7 @@
     "react-dom": "^19.3.1",
     "typescript": "^7.1.2",
     "webpack": "^5.114.5",
-    "webpack-cli": "^7.3.4"
+    "webpack-cli": "^8.0.0"
   },
   "peerDependencies": {
     "react": ">=16.8.0",
